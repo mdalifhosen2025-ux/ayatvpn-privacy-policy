@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AyatVPN</title>
+  <meta name="description" content="Official Privacy Policy for AyatVPN (com.ayatvpn.free.ayman) complying with Google Play Console policy, covering Android VpnService, Google AdMob, OneConnect SDK, and Google Firebase." />
+  <style>
+    :root {
+      --bg-start: #09111e;
+      --bg-end: #101a2b;
+      --card-bg: rgba(24, 35, 52, 0.88);
+      --card-border: rgba(44, 229, 217, 0.18);
+      --accent: #2ce5d9;
+      --accent-blue: #3b82f6;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-body: #cbd5e1;
+      --table-header: rgba(44, 229, 217, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: linear-gradient(160deg, var(--bg-start) 0%, var(--bg-end) 100%);
+      color: var(--text-body);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 24px 16px 56px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, rgba(44, 229, 217, 0.14), rgba(59, 130, 246, 0.14));
+      border: 1px solid rgba(44, 229, 217, 0.32);
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .shield-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-blue));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #09111e;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-bar strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    section.card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+
+    section.card h2 {
+      font-size: 1.08rem;
+      font-weight: 650;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    section.card p {
+      font-size: 0.95rem;
+      color: var(--text-body);
+    }
+
+    section.card p + p {
+      margin-top: 10px;
+    }
+
+    section.card ul {
+      margin: 10px 0 0 20px;
+      font-size: 0.95rem;
+    }
+
+    section.card li {
+      margin-bottom: 6px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      min-width: 560px;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--table-header);
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code {
+      background: rgba(15, 23, 42, 0.7);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      color: var(--accent);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 12px 40px;
+      }
+
+      header.hero {
+        padding: 20px 18px;
+      }
+
+      h1 {
+        font-size: 1.45rem;
+      }
+
+      section.card {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="shield-badge" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm0 10.99h6c-.46 3.74-2.85 7.05-6 8.08V13H6V6.3l6-2.25v8.94z"/>
+          </svg>
+        </div>
+        <div>
+          <h1>AyatVPN Privacy Policy</h1>
+          <p class="subtitle">Google Play Console–compliant disclosures for Android VpnService, AdMob, OneConnect &amp; Firebase</p>
+        </div>
+      </div>
+      <div class="meta-bar">
+        <span><strong>Application:</strong> AyatVPN</span>
+        <span><strong>Package Name:</strong> com.ayatvpn.free.ayman</span>
+        <span><strong>Effective / Last Updated:</strong> December 25, 2026</span>
+        <span><strong>Contact:</strong> <a href="mailto:mdalifhosen2025@gmail.com">mdalifhosen2025@gmail.com</a></span>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. Overview &amp; No-Account Design</h2>
+      <p>
+        This Privacy Policy explains how <strong>AyatVPN</strong> (<code>com.ayatvpn.free.ayman</code>) handles
+        information when you use our Android application. AyatVPN does <strong>not</strong> require account
+        creation, login, registration, Google Sign-In, or paid subscriptions.
+      </p>
+      <p>
+        To support abuse prevention and server-verified rewarded ad unlocks, the app generates a random local
+        installation UUID stored on your device. This identifier is not linked to your name, email address, or
+        phone number.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. VPN Connection Data Handling (Android VpnService)</h2>
+      <p>
+        AyatVPN uses Android's <code>VpnService</code> API (with a foreground service notification showing the
+        active server and Disconnect control) as its core functionality to establish an encrypted device-level
+        tunnel to remote VPN servers.
+      </p>
+      <p>
+        Connection state, session duration, and byte counters displayed on the Home screen are sampled locally
+        via Android <code>TrafficStats</code> and are not transmitted as browsing logs. Any absolute zero-log
+        assurance applies only after final production VPN server configurations are audited and verified by
+        the operator.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. IP Address Processing</h2>
+      <p>
+        Your device's source IP address is necessarily processed transiently by network infrastructure and the
+        selected VPN gateway to establish encrypted connectivity, measure server reachability, and route
+        responses back to your device. VIP exit-node rotation routes traffic through legitimately leased,
+        operator-controlled exit nodes.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Data Collection &amp; Google Play Data Safety Summary</h2>
+      <p>
+        AyatVPN itself does not collect personal information such as your name, email address, phone number,
+        contacts, messages, photos, or browsing history. However, integrated third-party SDKs (Google AdMob and
+        Google Firebase) may process limited data types as summarized below:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>Collected / Shared</th>
+              <th>Purpose</th>
+              <th>Source / SDK</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Approximate location (IP-based)</td>
+              <td>Collected &amp; Shared</td>
+              <td>Advertising, fraud prevention, security</td>
+              <td>Google AdMob</td>
+            </tr>
+            <tr>
+              <td>App interactions (ad views/clicks)</td>
+              <td>Collected &amp; Shared</td>
+              <td>Advertising, analytics</td>
+              <td>Google AdMob</td>
+            </tr>
+            <tr>
+              <td>Crash logs &amp; diagnostics</td>
+              <td>Collected &amp; Shared</td>
+              <td>Analytics, app functionality, stability</td>
+              <td>Google AdMob / Firebase</td>
+            </tr>
+            <tr>
+              <td>Device or other IDs (Advertising ID &amp; random installation UUID)</td>
+              <td>Collected &amp; Shared (Ad ID)</td>
+              <td>Advertising, app functionality, fraud &amp; replay prevention</td>
+              <td>Google AdMob / Firebase</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>5. Connection Logs &amp; Operational Metadata</h2>
+      <p>
+        To operate backend reward verification and prevent replay abuse, Firebase Cloud Functions may store
+        minimal operational metadata such as randomized installation IDs, one-time reward nonces,
+        server-issued expiration timestamps, and rate-limiting counters. Browsing history, DNS query content,
+        and visited URLs are not intentionally collected by AyatVPN application code.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Network Traffic Handling</h2>
+      <p>
+        AyatVPN does not inject advertisements into VPN tunnel traffic, does not redirect or manipulate user
+        traffic for advertising purposes, and does not sell user browsing activity. Traffic inside the active
+        tunnel is encrypted by the configured VPN provider protocol.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Advertising &amp; Google AdMob</h2>
+      <p>
+        AyatVPN is ad-supported via Google AdMob, using:
+      </p>
+      <ul>
+        <li><strong>Anchored Banner Ads</strong> on the Home and Server List screens.</li>
+        <li><strong>Rewarded Video Ads</strong> to temporarily unlock or extend Premium and VIP access (+10 minutes per completed ad, stackable).</li>
+        <li><strong>App Open Ads</strong> shown when returning to the app from background with cooldown limits and guards so they do not interrupt VPN permission dialogs or rewarded ads.</li>
+      </ul>
+      <p>
+        AdMob may process device identifiers (including the Android Advertising ID via the
+        <code>AD_ID</code> permission), approximate IP-based location, diagnostics, and ad interaction signals
+        in accordance with Google's Privacy Policy. Free VPN access is always free and is never blocked if ads
+        fail to load or are unavailable.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. OneConnect SDK</h2>
+      <p>
+        For Free and Premium VPN connections, AyatVPN integrates the OneConnect SDK to connect your device to
+        OneConnect-operated VPN infrastructure. Server availability and connection handling are additionally
+        subject to OneConnect's own privacy policy and terms of service.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>9. Firebase Services</h2>
+      <p>
+        AyatVPN's backend uses Google Firebase services: Cloud Firestore (server metadata, nonce records, and
+        unlock grants), Firebase Cloud Functions (server-side reward verification, session checks, and VIP exit
+        selection), Firebase App Check (request attestation), and Firebase Remote Config (dynamic app
+        parameters).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>10. Third-Party Service Providers</h2>
+      <p>
+        In addition to Google AdMob, Google Firebase, and OneConnect, authorized leased VIP VPN infrastructure
+        providers process encrypted packet transport strictly to deliver the requested VPN session. Please
+        review each provider's privacy documentation:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy &amp; Data Disclosures</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>11. Data Security &amp; Encryption in Transit</h2>
+      <p>
+        All network communication between AyatVPN and backend services is encrypted in transit over HTTPS
+        (cleartext traffic is disabled via <code>usesCleartextTraffic="false"</code>). Private VPN credentials,
+        AdMob server-side verification secrets, and administrative tokens are excluded from the Android app
+        package and managed exclusively inside cloud backend environments guarded by Firebase App Check and
+        least-privilege Firestore Security Rules.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>12. Data Retention &amp; Deletion</h2>
+      <p>
+        Because AyatVPN does not create user accounts, there is no account database to delete. Short-lived
+        reward nonces and expired unlock grant records are retained only as long as needed to prevent duplicate
+        reward claims, enforce rate limits, and troubleshoot abuse. Local DataStore preferences (selected
+        server, installation UUID, and last verified unlock timestamps) stay on your device until you clear
+        app storage or uninstall AyatVPN.
+      </p>
+      <p>
+        If you have questions or wish to request deletion of any operational metadata associated with an
+        installation ID, email us at <a href="mailto:mdalifhosen2025@gmail.com">mdalifhosen2025@gmail.com</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>13. Children's Privacy</h2>
+      <p>
+        AyatVPN is intended for a general adult audience (18+) and is not directed to children under 13 (or the
+        equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from
+        children. If you believe a child has submitted personal data, please contact us so we can promptly
+        remove it.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>14. Your Privacy Rights (GDPR, CCPA/CPRA &amp; Global)</h2>
+      <p>
+        Depending on your region, you may have the right to request information about data processed, request
+        correction or deletion where applicable, reset your Android Advertising ID in device settings, limit
+        ad personalization, disconnect VPN services at any time, or uninstall the app to remove all locally
+        stored data.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>15. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect changes in AyatVPN features, third-party
+        SDKs, or legal/Play Store requirements. Updates will be published on this page with a revised effective
+        date and updated inside the app.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>16. Contact Information</h2>
+      <p>
+        For privacy questions, data inquiries, deletion requests, or security reports regarding AyatVPN,
+        contact the developer at:
+        <a href="mailto:mdalifhosen2025@gmail.com">mdalifhosen2025@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 AyatVPN. All rights reserved.
+    </footer>
+  </main>
+</body>
